@@ -1,0 +1,18 @@
+.vercel
+.DS_Store
+*.log
+preview_*.png
+section_*.png
+sec_*.png
+node_modules/
+.env
+.env.local
+# レビュー・確認用スクリーンショット（本番不要）
+*_*.png
+review_*.png
+review_screenshots/
+PREDEPLOY_*.png
+chk*.png
+d_*.png
+m_*.png
+final_*.png
